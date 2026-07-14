@@ -91,4 +91,4 @@ npm run dev:agents   # agents runtime (edgeone makers dev)
 
 Built at the Agent Forge Mini Hackathon in San Francisco (July 3, 2026, Digital Jungle SF), where it took **2nd place**.
 
-**Source:** https://github.com/dinilb/loopback/
+**Source:** https://github.com/chuckabox/Loopback/
